@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="cadastro">
+    <h1>Cadastro de usuário</h1>
+    <label for="nome">Digite seu nome:</label>
+    <input type="text" id="nome" placeholder="digite seu nome" required><br><br>
+
+    <label for="email">Digite seu email:</label>
+    <input type="text" id="email" placeholder="digite seu email" required><br><br>
+
+    <label for="senha">Digite sua senha:</label>
+    <input type="password" id="senha" placeholder="entre 6 a 32 caracteres" required maxlength="32" minlength="6"><br><br>
+
+    <label for="data">Data de nascimento:</label>
+    <input type="date" id="data"><br><br>
+
+    <label for="genero">Gênero:</label>
+    <input type="radio" id="masculino" name="genero">
+    <label for="masculino">Masculino</label>
+    <input type="radio" id="feminino" name="genero">
+    <label for="feminino">Feminino</label>
+    <input type="radio" id="naobinario" name="genero">
+    <label for="naobinario">Não-binário</label>
+    <input type="radio" id="outro" name="genero">
+    <label for="outro">Outro</label>
+    <br><br>
+
+    <label for="estadocivil">Estado civil:</label>
+    <select name="estadocivil" id="estadocivil">
+        <option value="solteiro">Solteiro(a)</option>
+        <option value="casado">Casado(a)</option>
+        <option value="divorciado">Divorciado(a)</option>
+        <option value="viuvo">Viúvo(a)</option>
+    </select>
+    <br><br>
+
+    <label for="interesses">Interesses:</label>
+    <input type="checkbox" id="esportes" name="esportes">
+    <label for="esportes">Esportes</label>
+    <input type="checkbox" id="tecnologia" name="tecnologia">
+    <label for="tecnologia">Tecnologia</label>
+    <input type="checkbox" id="arte" name="arte">
+    <label for="arte">Arte</label>
+    <br><br><br><br>
+    <button>Enviar</button>
+    <br><br>
+</form>
+    <style>
+        body{
+            text-align: center;
+            padding-top: 50px;
+            background-color: rgb(113, 113, 240);
+            padding-left: 400px; padding-right: 400px;
+        }
+        input{
+            background-color: rgb(175, 175, 255);
+        }
+        button{
+            border-radius: 10px;
+            background-color: rgb(175, 175, 255);
+        }
+        date{
+            background-color: rgb(175, 175, 255); 
+        }
+        radio{
+            background-color: rgb(175, 175, 255);  
+        }
+        select{
+            background-color: rgb(175, 175, 255);
+        }
+        h1{
+            color: white;
+        }
+        form{
+            border: black solid 0.5px;
+            background-color: rgb(144, 144, 255);
+        }
+    </style>
+</body>
+</html>

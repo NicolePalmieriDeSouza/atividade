@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="formulario">
+        <h1>Cadastre-se</h1>
+        <label for="nome">Digite seu nome:</label>
+        <input type="text" id="nome" required name="nome" placeholder="digite seu nome">
+        <br><br>
+
+
+        <label for="estados">Estados que você já visitou:</label>
+        <ul>
+            <li>
+                <input type="checkbox" id="rj" name="estados">
+                <label for="rj">Rio de Janeiro</label>
+            </li>
+            <li>
+                <input type="checkbox" id="sp" name="estados">
+                <label for="sp">São Paulo</label>
+            </li>
+        </ul>
+        
+
+
+        <label for="civil">
+            Estado civíl:
+        </label><br>
+        <input type="radio" id="solteiro" name="civil" value="solteiro" checked>
+        <label for="solteiro">Solteiro(a)</label>
+        <input type="radio" id="casado" name="civil" value="casado" checked>
+        <label for="casado">Casado(a)</label>
+        <input type="radio" id="viuvo" name="civil" value="viuvo" checked>
+        <label for="viuvo">Viúvo(a)</label>
+        <br><br>
+<label for="natal">Mensagem de natal:</label><br>
+        <textarea name="natal" id="natal" rows="4" cols="50"></textarea>
+<br><br>
+<label for="escolaridade">Grau Escolar:</label>
+<select name="escolaridade" id="escolaridade">
+    <option value="">Selecione</option>
+    <option value="fundamental">Ensino fundamental</option>
+    <option value="medio">Ensino médio</option>
+    <option value="superior">Ensino superior</option>
+</select>
+        <button type="submit">Enviar</button>
+    </form>
+    <style>
+    </style>
+</body>
+</html>
